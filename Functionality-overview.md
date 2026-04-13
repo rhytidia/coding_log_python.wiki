@@ -1,13 +1,13 @@
 # Project planning notes
 
-## Proof of concept draft functionality
+## MVP draft functionality
 
 - Program runs in CLI, and at first needs to be manually run by the user to start it (see stretch goals below)
 - Program asks a series of questions about coding activity that day and writes the answers to a markdown (MD) file
 - There will be a fairly short series of questions to encourage regular logging
 - Doesn't create a new MD file per day but adds new daily logs to one MD file until a particular limit is reached (still deciding between, say, 10 entries before a new file is created or maybe create a new file every month). New logs are written under an h2 markdown heading, with questions and answers included.
-- Users will be able to skip questions or end the log early
-- MD file will be saved to a folder with the file path provided in the CLI when completed
+- Users will be able to skip questions or end the log early, writing any answers that have been completed to that point
+- MD file will be saved to a folder with the file path returned in the CLI when completed
 
 ## Finished functionality
 - GUI interface, including opening the file finder window to the file path for the md file when log is completed & saved
