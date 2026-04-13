@@ -1,10 +1,13 @@
 # Short progress updates on this project
 
-## 2026-04-11
+## 2026-04-13
 
 **What's done**
-- Have short python program that asks questions and gets input through CLI and writes to a markdown (MD) file whose file path is hardcoded into the program
+- Have short python program that asks questions and gets input through CLI and writes questions (in bold) and answers (plain text) to a markdown (MD) file whose file path is hardcoded into the program
 
+**Working on**
+- Write today's date at the top of the file in an h2 in markdown before writing the questions and answers. Learn how to use the `datetime` module to do this
 
-**Next steps**
-- User provides directory for the coding log files and the program creates its own file in the directory with today's date as filename. Currently just testing out individual logs for single days, later doing multiple days per file as per [[Functionality overview]].
+**Later steps**
+- Learning to use `datetime` will be useful for generating a new file with today's date as the filename.
+- Then later I will need to write today's date as an h2 for log entries that start with today's date into a file that contains multiple log entries (as per [[Functionality overview]] plans).
