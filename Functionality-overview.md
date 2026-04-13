@@ -1,4 +1,4 @@
-# Project planning notes
+# Overview of planned functionality
 
 ## MVP draft functionality
 
