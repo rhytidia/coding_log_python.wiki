@@ -1,6 +1,6 @@
-# Short progress updates on this project
+Short progress updates on this project.
 
-## 2026-04-13
+# 2026-04-13
 
 **What's done**
 - Have short python program that asks questions and gets input through CLI and writes questions (in bold) and answers (plain text) to a markdown (MD) file whose file path is hardcoded into the program
@@ -11,3 +11,17 @@
 **Later steps**
 - Learning to use `datetime` will be useful for generating a new file with today's date as the filename.
 - Then later I will need to write today's date as an h2 for log entries that start with today's date into a file that contains multiple log entries (as per [[Functionality overview]] plans).
+
+# 2026-04-14
+
+**What's done**
+- Program now writes today's date in an h2 in the markdown file before writing the questions & answers.
+- If there is already a string with today's date in the file, then an h3 with "Update at" and the current time (HH:MM) is written before the question/answer list. So for a single day, the first log is printed under an h2 with today's date, and subsequent logs on the same day are written under an h3 that says "Update at {HH:MM}".
+- If a question isn't answered, the question isn't printed in the MD file.
+
+**Working on**
+- Looking into how to open a new file within a user-provided directory and name it with today's date.
+- Check to see if there is a file with today's date already and if not, create one.
+
+**Later steps**
+- Don't create a new file for each day, but append to existing file. Start a new file after X number of days or when a new month starts.
