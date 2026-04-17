@@ -24,4 +24,14 @@ Short progress updates on this project.
 - Check to see if there is a file with today's date already and if not, create one.
 
 **Later steps**
-- Don't create a new file for each day, but append to existing file. Start a new file after X number of days or when a new month starts.
+- Don't create a new file for each day, but append to existing file. 
+- Start a new file after X number of days or when a new month starts.
+
+# 2026-04-17
+
+**What's done**
+- Program now opens a file with user-provided directory, with some error handling (could be improved)
+- Noted above that I want to have it check if there's a file with today's date already; that automatically happens when I use `with open()` with 'a' flag.
+
+**Working on**
+- Same as "later steps" for 2026-04-14
