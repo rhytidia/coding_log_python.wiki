@@ -35,3 +35,11 @@ Short progress updates on this project.
 
 **Working on**
 - Same as "later steps" for 2026-04-14
+
+# 2026-06-04
+
+This has languished a bit while I started the [Bad Website Club](https://badwebsite.club/) HTML and CSS bootcamp, using [Free Code Camp's Responsive Web Design Certification](https://www.freecodecamp.org/learn/responsive-web-design-v9).
+
+**Working on**
+- Have heard that there may be other ways to do a GUI interface with Python than tkinter so I'm doing some web research on various features and then decide which I want to start learning. 
+- I also need to go back to the code and see how far I've gotten with unit testing for inputs. Current testing file is `test_get_filepath.py` in this repo.
