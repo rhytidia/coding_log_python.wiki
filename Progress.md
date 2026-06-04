@@ -36,10 +36,22 @@ Short progress updates on this project.
 **Working on**
 - Same as "later steps" for 2026-04-14
 
+# 2026-04-30
+
+*I added this later, based on separate notes I have*
+
+**What's done**
+- Created a new version of the get_filepath function, which creates a filepath with the current month rather than the current date, then sends that over to main.py to open in "append" mode
+    - This should create the file if it doesn't exist, and open it if it does
+
+**To work on**
+- It opens the monthly file but the first entry is "update at {time}" rather than just the first entry, so that needs to be fixed
+- more unit tests! 
+
 # 2026-06-04
 
 This has languished a bit while I started the [Bad Website Club](https://badwebsite.club/) HTML and CSS bootcamp, using [Free Code Camp's Responsive Web Design Certification](https://www.freecodecamp.org/learn/responsive-web-design-v9).
 
-**Working on**
+**To work on**
 - Have heard that there may be other ways to do a GUI interface with Python than tkinter so I'm doing some web research on various features and then decide which I want to start learning. 
 - I also need to go back to the code and see how far I've gotten with unit testing for inputs. Current testing file is `test_get_filepath.py` in this repo.
