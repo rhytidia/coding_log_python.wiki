@@ -10,7 +10,7 @@
 - [X] User-skipped questions will not be written to the MD log file
 - [X] Updates to a log on the same day will be saved under an h3 heading with "Update at <current time>"
 - [X] MD file will be saved to a folder with the file path returned in the CLI when completed
-- [ ] Doesn't create a new MD file per day but adds new daily logs to one MD file until a particular limit is reached (still deciding between, say, 10 entries before a new file is created or maybe create a new file every month). New logs for a day are written under an h2 markdown heading with that day's date
+- [X] Doesn't create a new MD file per day but adds new daily logs to one MD file until a particular limit is reached (still deciding between, say, 10 entries before a new file is created or maybe create a new file every month). New logs for a day are written under an h2 markdown heading with that day's date
 
 ## Finished functionality
 - [ ] Program will ask if user wants to use a "default" (user-defined) filepath (Y/N) or input a new filepath
