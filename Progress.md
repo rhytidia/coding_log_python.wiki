@@ -55,3 +55,18 @@ This has languished a bit while I started the [Bad Website Club](https://badwebs
 **To work on**
 - Have heard that there may be other ways to do a GUI interface with Python than tkinter so I'm doing some web research on various features and then decide which I want to start learning. 
 - I also need to go back to the code and see how far I've gotten with unit testing for inputs. Current testing file is `test_get_filepath.py` in this repo.
+
+# 2026-06-20
+
+Still focusing on Bad Website Club HTML and CSS bootcamp (a couple of weeks left) but trying to also spend a little time in between with this.
+
+**What's done**
+- Cleaned up some messages printed to the console and committed changes.
+
+**Working on**
+- Learning tkinter--decided to start python GUI by learning this b/c it seems a simple option to start with
+
+**To work on**
+- Need to get back to looking at the testing files and see what else I need to test (if anything at this point)
+- Continue practicing with tkinter
+- Currently, the program not only opens a file at the user-specified filepath, but already writes the date to it even if the user doesn't answer any questions/log any information (so then there's a date heading but no info after that). Need to adjust the flow so that the date heading is only written to the file if the user answers some questions/writes a log. 
