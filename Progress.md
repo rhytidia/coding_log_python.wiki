@@ -65,8 +65,10 @@ Still focusing on Bad Website Club HTML and CSS bootcamp (a couple of weeks left
 
 **Working on**
 - Learning tkinter--decided to start python GUI by learning this b/c it seems a simple option to start with
+- Have a very simple window opening in tkinter so far with a window title, a label sitting at the top of the window, and an entry box with a label (stuff entered there goes nowhere at this point).
 
 **To work on**
 - Need to get back to looking at the testing files and see what else I need to test (if anything at this point)
 - Continue practicing with tkinter
 - Currently, the program not only opens a file at the user-specified filepath, but already writes the date to it even if the user doesn't answer any questions/log any information (so then there's a date heading but no info after that). Need to adjust the flow so that the date heading is only written to the file if the user answers some questions/writes a log. 
+- This "progress" wiki page is getting long; change it so that there are sub-folders that are months (is that possible in the wiki?)
