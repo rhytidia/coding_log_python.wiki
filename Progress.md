@@ -72,3 +72,18 @@ Still focusing on Bad Website Club HTML and CSS bootcamp (a couple of weeks left
 - Continue practicing with tkinter
 - Currently, the program not only opens a file at the user-specified filepath, but already writes the date to it even if the user doesn't answer any questions/log any information (so then there's a date heading but no info after that). Need to adjust the flow so that the date heading is only written to the file if the user answers some questions/writes a log. 
 - This "progress" wiki page is getting long; change it so that there are sub-folders that are months (is that possible in the wiki?)
+
+# 2026-08-08
+
+**What's done**
+- Refactored so that main.py mostly just calls other functions
+- Now the date or time headings are only written in the markdown file if the user provides an answer to at least one question (before these were written as soon as the file was opened so if the user typed "end" and answered no questions there were headings written into the file with no content below).
+- Now instead of writing each question and answer as soon as the user enters each answer, the questions and answers are collected into a dictionary and written once after all questions are answered or skipped (or if the user answers at least one and then types "end").
+- Wrote more unit tests and refactored others to fit with new code structure
+
+**Working on**
+- Finishing unit tests to fit the new code structure
+- Adding the option for the user to go back to the previous question if they accidentally skipped it, or want to change their answer.
+
+**Change of plans**
+- I was going to add a GUI with tkinter but have decided that I'll stop with finishing the above and all the testing. I am not sure how much value it will be to learn tkinter at this point and I have other projects to work on!
