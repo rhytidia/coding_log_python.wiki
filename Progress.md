@@ -87,3 +87,14 @@ Still focusing on Bad Website Club HTML and CSS bootcamp (a couple of weeks left
 
 **Change of plans**
 - I was going to add a GUI with tkinter but have decided that I'll stop with finishing the above and all the testing. I am not sure how much value it will be to learn tkinter at this point and I have other projects to work on!
+
+# 2026-08-09
+
+**What's done**
+- Completed functionality for the user to go back to the previous question, through some trial and error of that not working as I had hoped. It is working now.
+- All unit tests complete; at least, as many as I could think of and probably more than necessary, but the point was learning how to do them.
+- Updated docstrings and comments in many of the files
+- Updated README with more info. May need to restructure that after reading other examples but good enough for now.
+
+**I am calling the project completed for now**
+I may do a few tweaks here and there, and maybe someday will add to the functionality, but need to put a pin in it at this point and move on. 
