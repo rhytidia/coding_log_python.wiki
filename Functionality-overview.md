@@ -2,7 +2,7 @@
 
 ## MVP draft functionality
 
-- [X] Program runs in CLI, and at first needs to be manually run by the user to start it (see stretch goals below)
+- [X] Program runs in CLI, and needs to be manually run by the user to start it (see stretch goals below)
 - [X] Program asks a series of questions about coding activity that day and writes the answers to a markdown (MD) file
 - [X] File path to MD file can be either hardcoded or user-inputted
 - [X] There will be a fairly short series of (hard-coded) questions to encourage regular logging 
@@ -13,8 +13,8 @@
 - [X] Doesn't create a new MD file per day but adds new daily logs to one MD file until a particular limit is reached (still deciding between, say, 10 entries before a new file is created or maybe create a new file every month). New logs for a day are written under an h2 markdown heading with that day's date.
 
 ## Finished functionality
-- [ ] user can type "back" to go back to an earlier question if they accidentally skipped it
-- [ ] Unit tests for major functionality in each module are written and passed
+- [X] user can type "back" to go back to an earlier question if they accidentally skipped it
+- [X] Unit tests for major functionality in each module are written and passed
 
 ## Possible future functionality
 
