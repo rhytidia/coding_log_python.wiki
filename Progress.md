@@ -75,6 +75,8 @@ Still focusing on Bad Website Club HTML and CSS bootcamp (a couple of weeks left
 
 # 2026-08-08
 
+I spent a good deal of time before now working on learning tkinter for GUI. I didn't make any commits to the project at this time. I did create a practice tkinter file to practice various features but it, along with other practice files, are ignored by git.
+
 **What's done**
 - Refactored so that main.py mostly just calls other functions
 - Now the date or time headings are only written in the markdown file if the user provides an answer to at least one question (before these were written as soon as the file was opened so if the user typed "end" and answered no questions there were headings written into the file with no content below).
